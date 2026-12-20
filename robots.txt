@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jaeyeol8712.github.io/blog/sitemap.xml
+Sitemap: https://jaeyeol8712.github.io/blog/sitemap_index.xml
